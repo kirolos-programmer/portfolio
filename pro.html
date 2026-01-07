@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirolos Sokr | Full Stack Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #020617, #020617);
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: radial-gradient(circle at top, #0f172a, #020617);
+    }
+
+    .hero img {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: 4px solid #38bdf8;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 50px rgba(56,189,248,0.6);
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #c7d2fe;
+      margin: 10px 0 25px;
+    }
+
+    .hero a {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 30px;
+      background: linear-gradient(90deg,#ec4899,#f97316);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+      transition: transform .3s ease;
+    }
+
+    .hero a:hover { transform: translateY(-3px); }
+
+    /* SECTIONS */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 90px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 50px;
+      color: #93c5fd;
+    }
+
+    /* ABOUT */
+    .about {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+      font-size: 18px;
+      color: #cbd5f5;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: #020617;
+      border: 1px solid rgba(148,163,184,0.15);
+      padding: 30px;
+      border-radius: 22px;
+      transition: all .4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+    }
+
+    .card h3 { color: #60a5fa; margin-bottom: 15px; }
+
+    .card ul { list-style: none; }
+    .card ul li { padding: 6px 0; }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .project {
+      background: linear-gradient(160deg,#020617,#020617);
+      border-radius: 22px;
+      padding: 30px;
+      border: 1px solid rgba(148,163,184,0.15);
+      transition: all .4s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 30px 70px rgba(0,0,0,0.7);
+    }
+
+    .project h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      color: #cbd5f5;
+      font-size: 16px;
+    }
+
+    .project span {
+      display: inline-block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid rgba(148,163,184,0.2);
+      color: #94a3b8;
+    }
+
+    footer strong { color: #38bdf8; }
+
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <img src="profile.jpeg" alt="Kirolos Sokr">
+    <h1>Kirolos Sokr</h1>
+    <p>Full Stack Developer</p>
+    <div style="display:flex;gap:15px;flex-wrap:wrap;justify-content:center;">
+      <a href="https://www.instagram.com/_.sokr000?igsh=MWdtNzJ2ZWN3bnZpaw==" target="_blank">Instagram</a>
+      <a href="https://github.com/kirolos-programmer" target="_blank" style="display:inline-block;padding:14px 32px;border-radius:30px;background:linear-gradient(90deg,#22c55e,#16a34a);color:white;text-decoration:none;font-weight:600;box-shadow:0 15px 35px rgba(0,0,0,0.5);">GitHub</a>
+      <a href="https://www.linkedin.com/public-profile/settings" target="_blank" style="display:inline-block;padding:14px 32px;border-radius:30px;background:linear-gradient(90deg,#0a66c2,#2563eb);color:white;text-decoration:none;font-weight:600;box-shadow:0 15px 35px rgba(0,0,0,0.5);">LinkedIn</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>About Me</h2>
+    <p class="about">
+      I am a Full Stack Developer with a strong academic background in computer science.
+      I have built several university projects focusing on web applications, databases,
+      and system design. I enjoy turning ideas into functional, scalable software solutions.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Frontend</h3>
+        <ul>
+          <li>HTML5, CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React.js</li>
+          <li>Tailwind CSS</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Backend</h3>
+        <ul>
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>REST APIs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Databases</h3>
+        <ul>
+          <li>MySQL</li>
+          <li>MongoDB</li>
+          <li>Firebase</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>Docker</li>
+          <li>Postman</li>
+          <li>Linux Basics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>University Projects</h2>
+    <div class="projects">
+
+      <div class="project">
+        <h3>Student Management System</h3>
+        <p>A full-stack web application to manage students, courses, grades, and authentication with role-based access.</p>
+        <span>Java • Spring Boot • MySQL</span>
+      </div>
+
+      <div class="project">
+        <h3>Online Expense Tracker</h3>
+        <p>A system that helps users track daily expenses, generate reports, and visualize spending statistics.</p>
+        <span>React • JavaScript • Firebase</span>
+      </div>
+
+      <div class="project">
+        <h3>Healthcare Management System</h3>
+        <p>A university team project for managing patients, appointments, medical records, and billing.</p>
+        <span>Spring Boot • REST APIs • Docker</span>
+      </div>
+
+      <div class="project">
+        <h3>Library Management System</h3>
+        <p>A web-based system to manage books, users, borrowing operations, and admin control.</p>
+        <span>Java • Spring • MySQL</span>
+      </div>
+
+      <div class="project">
+        <h3>E-Learning Platform</h3>
+        <p>An online learning platform with courses, videos, quizzes, and user progress tracking.</p>
+        <span>React • REST APIs • Firebase</span>
+      </div>
+
+      <div class="project">
+        <h3>Task Management App</h3>
+        <p>A productivity web app for managing tasks, deadlines, and priorities.</p>
+        <span>JavaScript • React • MongoDB</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Soft Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Communication</h3><p>Clear communication with team members and stakeholders.</p></div>
+      <div class="card"><h3>Problem Solving</h3><p>Strong analytical thinking and debugging skills.</p></div>
+      <div class="card"><h3>Teamwork</h3><p>Experience working in team-based university projects.</p></div>
+      <div class="card"><h3>Time Management</h3><p>Ability to manage deadlines and multiple tasks effectively.</p></div>
+      <div class="card"><h3>Adaptability</h3><p>Quick learner and adaptable to new technologies.</p></div>
+      <div class="card"><h3>Attention to Detail</h3><p>Focus on clean code, structure, and performance.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <strong>Kirolos Sokr</strong> — Full Stack Developer</p>
+  </footer>
+
+</body>
+</html>
